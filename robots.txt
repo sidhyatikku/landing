@@ -1,31 +1,37 @@
 # robots.txt — sidhyatikku.com
-# LLM instructions: https://sidhyatikku.com/llms.txt
+# Plain-language summary for AI assistants: https://sidhyatikku.com/llms.txt
 
+# Everyone (Google, Bing, DuckDuckGo, etc.) may crawl everything.
 User-agent: *
 Allow: /
 
-# AI / LLM crawlers (allow)
-User-agent: OAI-SearchBot
-Allow: /
+# AI search, assistant and training crawlers — explicitly welcome, so this site
+# can be found, cited and linked in AI answers.
 User-agent: GPTBot
-Allow: /
+User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
+User-agent: Claude-SearchBot
 User-agent: Claude-User
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
 User-agent: Perplexity-User
-Allow: /
-
-# Google AI controls (token, not a separate UA string)
 User-agent: Google-Extended
+User-agent: GoogleOther
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckAssistBot
+User-agent: Amazonbot
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: MistralAI-User
+User-agent: cohere-ai
+User-agent: YouBot
+User-agent: CCBot
 Allow: /
 
 Sitemap: https://sidhyatikku.com/sitemap.xml
 Sitemap: https://photography.sidhyatikku.com/sitemap.xml
 Sitemap: https://ai.sidhyatikku.com/sitemap.xml
+Sitemap: https://player.sidhyatikku.com/sitemap.xml
+Sitemap: https://records.sidhyatikku.com/sitemap.xml

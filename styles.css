@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/* Manrope is loaded from <head> with preconnect (faster than a CSS @import). */
 
 
   html {
@@ -128,6 +128,7 @@
       font-size: 16px;
       color: #A8907A;
       font-weight: 700;
+      text-transform: uppercase;
     }
 
     .exp {
@@ -193,6 +194,44 @@
         font-size: 14px;
     }
 
+
+
+    /* ---- Semantic element resets (keep the original look) ---- */
+    .intro-title, .section-title, .title, .intro-text, .links, .exp, .exp2 {
+      margin: 0;
+    }
+
+    .links, .exp, .exp2 {
+      list-style: none;
+      padding: 0;
+    }
+
+    .title {
+      font-size: inherit;
+    }
+
+    address.subtext {
+      font-style: normal;
+    }
+
+    /* ---- Accessibility ---- */
+    .visually-hidden {
+      position: absolute !important;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    a:focus-visible {
+      outline: 2px solid #816040;
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
 
     /* desktop small */
 @media only screen and (max-width: 1250px) and (orientation: landscape) {

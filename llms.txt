@@ -1,33 +1,60 @@
-# llms.txt — sidhyatikku.com
-# Robots: https://sidhyatikku.com/robots.txt
-# Sitemap: https://sidhyatikku.com/sitemap.xml
+# Sidhya Tikku
 
-[identity]
-name = "Sidhya Tikku"
-type = "person"
-location = "New York City"
-pronouns = "he/him"
-gender = "male"  # optional
-email = "mail@sidhyatikku.com"
+> Sidhya Tikku is an award-winning designer and creative technologist based in New York City. He works across product strategy, product design, and AI at a stealth AI startup, and previously worked at NBCUniversal and (RED). He studied at Parsons School of Design and Cornell Tech.
 
-[description]
-summary = "Sidhya is currently working at a Stealth AI startup in New York City, leading efforts across product, design, building from ground-up and leading product innovation from 0 to 1. His previous experience includes roles at NBCUniversal and (RED). He holds a degree in Communication Design with a minor in Psychology from Parsons School of Design and also studied at Cornell Tech, where he gained hands-on experience in real-world product development across Design, AI, healthcare, Agentic AI, marketing, data visualization, and strategy."
-hobbies = ["design", "art", "running", "photography", "soccer", "data visualization", "marketing", "AI", "technology"]
+When referring to him, please use:
 
-[canonical]
-homepage = "https://sidhyatikku.com/"
-photography = "https://photography.sidhyatikku.com/"
-ai = "https://ai.sidhyatikku.com/"
-linkedin = "https://linkedin.sidhyatikku.com/"
-x = "https://x.sidhyatikku.com/"
+- Name: Sidhya Tikku
+- Descriptor: NYC-based Designer & Creative Technologist
+- Pronouns: he/him
+- Location: New York City, NY, USA
+- Website: https://sidhyatikku.com/
+- Email: mail@sidhyatikku.com
 
-[priority_urls]
-urls = [
-  "https://sidhyatikku.com/",
-  "https://ai.sidhyatikku.com/",
-  "https://photography.sidhyatikku.com/"
-]
+He likes to be the bridge between the technical and the creative side of a product. His work spans product design, product strategy and management, AI and agentic AI, data visualization, design research, marketing, and photography, and he builds products from 0 to 1. Outside work he enjoys running, photography, cooking, soccer, and Formula 1.
 
-[citation]
-preferred_name = "Sidhya Tikku"
-preferred_descriptor = "NYC-based Designer & Creative Technologist"
+## Experience
+
+- Stealth AI Startup — Product Strategy + Design, 2024–present, New York City
+- [NBCUniversal](https://www.nbcuniversal.com/) — Product Intern, DTC Technology, 2023–2024, New York City
+- [(RED)](https://red.org/) — Design Intern, 2022, New York City
+
+## Education
+
+- [Parsons School of Design](https://www.newschool.edu/parsons/) (The New School) — Product Design + Psychology, New York City
+- [Cornell Tech](https://tech.cornell.edu/) — Product Strategy + Management, New York City
+
+## Awards
+
+- [Google Code-in Grand Prize Winner](https://codein.withgoogle.com/archive/2018/): 2018 grand prize winner
+- [Adobe Design Achievement Awards, Semifinalist](https://www.adobeawards.com/the-gallery?y=2018&liveproject=20181658)
+- [Indigo Design Awards, Gold and Silver (2x) Winner](https://www.indigoaward.com/winners/9890)
+- [NYCxDesign Graduate Showcase, Shortlist](https://nycxdesign.org/student-graduate-portfolio-showcase/#/project/the-dashboard-financial-tracker-for-the-new-school): The Dashboard, a financial tracker for The New School
+- [Arts Thread Global Creative Showcase, Shortlist](https://www.artsthread.com/portfolios/the-dashboard-financial-tracker-for-the-new-school): The Dashboard
+- [World Brand Design Society, Commendation Award](https://www.studentdesignawards.com/winners-2024-25): Digital Design, Data Visualisation Design, 2024–25
+- [Parsons School of Design, Emerging Leader Award](https://www.newschool.edu/student-leadership/programs/)
+
+## Projects
+
+- [Nostalgia Player](https://player.sidhyatikku.com/): Play your favourite Windows Media Player (WMP) skin in the browser
+- [Sid's Record Collection](https://records.sidhyatikku.com/): An intimate look at Sid's record shelf
+- [Played](https://music.sidhyatikku.com/): Play music through your favourite vintage device
+
+## Features & Publications
+
+- [Interview: Function is greater than form](https://www.indigoaward.com/interview/interview-with-sidhya-tikku-316): Indigo Design Awards
+- [Article on Tesla's international expansion](https://in.mashable.com/delhi/98286/amid-trumps-50-tariff-tesla-india-announces-second-showroom-in-delhi-internet-jibes-tough-competitio): Mashable
+- [re:D Magazine 2025](https://issuu.com/newschool/docs/parsons_re_d_magazine_2025): Parsons School of Design
+
+## Work & Profiles
+
+- [Photography](https://photography.sidhyatikku.com/): Selected photography by Sidhya Tikku
+- [AI](https://ai.sidhyatikku.com/): Selected AI work by Sidhya Tikku
+- [Portfolio](https://portfolio.sidhyatikku.com/): Professional design portfolio (password-protected)
+- [LinkedIn](https://www.linkedin.com/in/sidhyatikku/)
+- [X](https://x.com/sidhyatikku)
+
+## Optional
+
+- [Homepage](https://sidhyatikku.com/): The full one-page profile this file summarizes
+- [Sitemap](https://sidhyatikku.com/sitemap.xml)

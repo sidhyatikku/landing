@@ -1,10 +1,21 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-US" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <link rel="shortcut icon" href="favi.png">
-    <title>Sidhya Tikku</title>
+    <title>Page not found – Sidhya Tikku</title>
+    <meta name="description" content="This page doesn't exist. Head back to sidhyatikku.com.">
+    <!-- Keep error pages out of search results -->
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#FCEFE3">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&amp;display=swap">
 
       <script async src="https://www.googletagmanager.com/gtag/js?id=G-8WGNZWHQKE"></script>
       <script>
@@ -15,31 +26,7 @@
         gtag('config', 'G-8WGNZWHQKE');
       </script>
 
-
-<meta name="title" content="Sidhya Tikku" />
-<meta name="description" content="Sidhya Tikku is a NYC-based award-winning Creative Technologist. He graduated from Parsons School of Design with a degree in Communication Design and also attended Cornell Tech. He likes to be the bridge that connects technical side with the creative side. His work often involves Product Design, Product Management, Photography, and Design research." />
-
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://sidhyatikku.com/" />
-<meta property="og:title" content="Sidhya Tikku" />
-<meta property="og:description" content="Sidhya Tikku is a NYC-based award-winning Creative Technologist. He graduated from Parsons School of Design with a degree in Communication Design and also attended Cornell Tech. He likes to be the bridge that connects technical side with the creative side. His work often involves Product Design, Product Management, Photography, and Design research." />
-<meta property="og:image" content="https://sidhyatikku.com/img.png" />
-
-<meta property="twitter:card" content="summary_large_image" />
-<meta property="twitter:url" content="https://sidhyatikku.com/" />
-<meta property="twitter:title" content="Sidhya Tikku" />
-<meta property="twitter:description" content="Sidhya Tikku is a NYC-based award-winning Creative Technologist. He graduated from Parsons School of Design with a degree in Communication Design and also attended Cornell Tech. He likes to be the bridge that connects technical side with the creative side. His work often involves Product Design, Product Management, Photography, and Design research." />
-<meta property="twitter:image" content="https://sidhyatikku.com/img.png" />
-
-
-</head>
-<body>
-
   <style>
-
-  @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
-
-
     html {
       background-color: #FCEFE3;
     }
@@ -52,7 +39,6 @@
           font-size: 18px;
           padding-bottom: 10vh;
       }
-
 
       .intro {
           margin-top: 45vh;
@@ -74,8 +60,8 @@
         align-items: baseline;
       }
 
-
       .intro-title {
+          margin: 0;
           font-size: 35px;
           font-weight: 600;
       }
@@ -87,21 +73,13 @@
         align-items: center;
       }
 
-      .link-title {
-          display: flex;
-          flex-direction: row;
-          gap: 5px;
-          font-size: 20px;
-          font-weight: 600;
-          align-items: baseline;
-      }
-
       .icon-link {
         width: auto;
         height: 14px;
       }
 
       .subtext {
+        margin: 0;
         text-decoration: none;
         color: #A8907A;
         font-size: 16px;
@@ -109,6 +87,7 @@
         display: flex;
         align-items: center;
       }
+
       a {
           text-decoration: none;
           color: #816040;
@@ -119,17 +98,20 @@
           text-decoration: underline;
       }
 
-
+      a:focus-visible {
+          outline: 2px solid #816040;
+          outline-offset: 3px;
+          border-radius: 2px;
+      }
   </style>
-
-
-        <div class="intro">
+</head>
+<body>
+        <main class="intro">
           <div class="intro-top">
-          <div class="name-main"> <div class="intro-title">Howdy, Cowboy</div> <img class ="icon-main" src="../icon.svg" alt="cowboy icon"></div>
-          <div class="subtext">Looks like you have wandered too far.</div>
+            <div class="name-main"><h1 class="intro-title">Howdy, Cowboy</h1> <img class="icon-main" src="/icon.svg" alt="" width="28" height="32" aria-hidden="true"></div>
+            <p class="subtext">Looks like you have wandered too far.</p>
           </div>
-          <div class ="subtext"><a href="/">Take me back to the Saloon </a><img class ="icon-link" src="../arrow.svg" alt="arrow icon" style="margin-left: 5px;"></div>
-
-        </div>
+          <p class="subtext"><a href="/">Take me back to the Saloon</a><img class="icon-link" src="/arrow.svg" alt="" width="12" height="13" aria-hidden="true" style="margin-left: 5px;"></p>
+        </main>
 </body>
 </html>

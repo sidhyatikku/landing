@@ -3,36 +3,52 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
+  <!-- Main site -->
   <url>
     <loc>https://sidhyatikku.com/</loc>
-    <lastmod>2026-02-18T18:00:00+00:00</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://sidhyatikku.com/favi.png</image:loc>
-      <image:title>Sidhya Tikku</image:title>
+      <image:loc>https://sidhyatikku.com/img.png</image:loc>
     </image:image>
   </url>
 
+  <!--
+    Sibling sites on *.sidhyatikku.com. Google accepts these cross-subdomain
+    entries when sidhyatikku.com is verified as a Domain property in Search
+    Console. Each site also publishes its own sitemap (see robots.txt).
+    portfolio.sidhyatikku.com is left out on purpose: it is password-protected
+    and its robots.txt blocks all crawlers.
+  -->
   <url>
-    <loc>https://portfolio.sidhyatikku.com/</loc>
-    <lastmod>2026-02-18T18:00:00+00:00</lastmod>
+    <loc>https://photography.sidhyatikku.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://photography.sidhyatikku.com/</loc>
-    <lastmod>2026-02-18T18:00:00+00:00</lastmod>
+    <loc>https://ai.sidhyatikku.com/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://player.sidhyatikku.com/</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://ai.sidhyatikku.com/</loc>
-    <lastmod>2026-02-18T18:00:00+00:00</lastmod>
-    <changefreq>weekly</changefreq>
+    <loc>https://records.sidhyatikku.com/</loc>
+    <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://music.sidhyatikku.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 
 </urlset>
