@@ -69,7 +69,11 @@
     .links {
       display: flex;
       flex-direction: row;
-      gap: 5vh;
+      flex-wrap: wrap;
+      /* Scales with width so all six links fit on one row from 1024px up;
+         never wider than the original 5vh. Wraps only as a fallback. */
+      column-gap: min(5vh, 1.8vw);
+      row-gap: 2vh;
     }
 
     .links a:hover {
